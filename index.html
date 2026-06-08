@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DIY Craft Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>DIY Craft Store</h1>
+    <nav>
+        <a href="cart.html">🛒 Keranjang</a>
+        <a href="history.html">📋 Riwayat Pembelian</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500"
+             alt="DIY Sulam Pemula">
+        <h3>DIY Sulam Pemula</h3>
+        <p>Rp50.000</p>
+        <button onclick="addToCart('DIY Sulam Pemula',50000)">
+            Tambah Keranjang
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500"
+             alt="DIY Paint Kit">
+        <h3>DIY Paint Kit</h3>
+        <p>Rp75.000</p>
+        <button onclick="addToCart('DIY Paint Kit',75000)">
+            Tambah Keranjang
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=500"
+             alt="DIY Candle Kit">
+        <h3>DIY Candle Kit</h3>
+        <p>Rp65.000</p>
+        <button onclick="addToCart('DIY Candle Kit',65000)">
+            Tambah Keranjang
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
